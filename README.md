@@ -4,23 +4,6 @@
 
 Meu nome é Pedro Lucas, tenho 18 anos e sou natural do Rio de Janeiro. Concluí o ensino médio técnico em Informática pela ETERJ. Sou apaixonado por tecnologia e atualmente estou aprofundando meus conhecimentos em desenvolvimento de software, com interesse em áreas como programação, inteligência artificial e inovação tecnológica. Ao longo da minha formação, desenvolvi projetos envolvendo desenvolvimento de sistemas, banco de dados e aplicações web, buscando sempre transformar ideias em soluções práticas. Tenho interesse em compartilhar conhecimentos, aprender novas tecnologias e continuar evoluindo profissionalmente na área de tecnologia.
 
-<p align="left">
-    <a href="https://github.com/pedrolucas257?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/pedrolucas257?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/pedrolucas257?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/pedrolucas257?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
-
 ---
 
 ### 🤖 Linguagens e Tecnologias
